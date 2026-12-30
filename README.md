@@ -2,6 +2,8 @@
 
 Capslight shows what [Claude Code](https://claude.com/claude-code) is doing on the Caps Lock light of your keyboard. It is a macOS menu bar app. It can also show an animated island at the notch.
 
+<img src="screenshots/island.gif" width="480" alt="The island at the notch: the mascot walks while Claude works, waves when Claude needs you, and jumps when Claude has finished">
+
 Capslight is not an official Anthropic app. The mascot is drawn in the style of Claude Code's mascot. Claude and its mascot belong to Anthropic.
 
 ## Signals
@@ -13,6 +15,8 @@ Capslight is not an official Anthropic app. The mascot is drawn in the style of 
 | Has finished | Double blink for 1 minute |
 
 You can change each signal in the menu. Capslight does not change the Caps Lock state itself.
+
+<img src="screenshots/panel.png" width="362" alt="The Capslight menu with the signals and the connected keyboards">
 
 ## Requirements
 
@@ -47,6 +51,8 @@ Then move `Capslight.app` to the Applications folder. To build the disk image, r
 
 - It adds a hook for 11 events to `~/.claude/settings.json`. It saves a backup first and keeps your other settings.
 - It makes a link at `~/.local/bin/capslight` to the command line tool inside the app.
+
+<img src="screenshots/connect.png" width="384" alt="The dialog that lists the hooks before Capslight adds them">
 
 **Disconnect** removes only these hooks and this link. The backups stay.
 
