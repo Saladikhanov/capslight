@@ -1,0 +1,4 @@
+Capslight.app/
+*.dmg
+*.o
+.DS_Store
