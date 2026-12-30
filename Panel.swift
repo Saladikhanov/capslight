@@ -213,7 +213,10 @@ struct Panel: View {
             Toggle("Open at login", isOn: Binding(get: { model.opensAtLogin }, set: model.setOpensAtLogin))
             if let problem = model.problem { note(problem) }
             if model.isConnected {
-                row("Connected to Claude Code") { Button("Disconnect…", action: model.disconnect) }
+                VStack(alignment: .leading, spacing: 4) {
+                    row("Connected to Claude Code") { Button("Disconnect…", action: model.disconnect) }
+                    note("Disconnect before you delete Capslight.")
+                }
             }
             HStack {
                 Button("Clear light") { forgetSessions(); model.update() }
