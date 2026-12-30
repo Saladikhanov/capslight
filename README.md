@@ -18,25 +18,28 @@ You can change each signal in the menu. Capslight does not change the Caps Lock 
 
 - A Mac with Apple silicon and macOS 14 or later. Capslight was tested only on macOS 27.2.1.
 - Claude Code.
-- Xcode Command Line Tools, to build the app.
 
 ## Install
 
-1. Get the source and build the app:
+1. Download [Capslight.dmg](https://github.com/Saladikhanov/capslight/releases/latest/download/Capslight.dmg) and open it.
+2. Drag Capslight to the Applications folder.
+3. Open Capslight from Applications. macOS blocks it, because Apple has not notarized it.
+4. Open **System Settings > Privacy & Security**. Find the message about Capslight and click **Open Anyway**.
+5. Click **Connect** when Capslight asks to connect to Claude Code.
 
-   ```bash
-   git clone https://github.com/Saladikhanov/capslight.git
-   cd capslight
-   ./build.sh
-   ```
+Capslight appears in the menu bar, not in the Dock. If an open Claude Code session shows no signal, restart that session.
 
-2. Move `Capslight.app` to the Applications folder.
-3. Open Capslight. It appears in the menu bar, not in the Dock.
-4. Click **Connect** when Capslight asks to connect to Claude Code.
+## Build from source
 
-If an open Claude Code session shows no signal, restart that session.
+You need the Xcode Command Line Tools.
 
-To build a disk image, run `./make-dmg.sh`. The app is not notarized by Apple. On another Mac, open **System Settings > Privacy & Security** and click **Open Anyway** at the first start.
+```bash
+git clone https://github.com/Saladikhanov/capslight.git
+cd capslight
+./build.sh
+```
+
+Then move `Capslight.app` to the Applications folder. To build the disk image, run `./make-dmg.sh`.
 
 ## Connection to Claude Code
 
